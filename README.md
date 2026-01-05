@@ -2,6 +2,13 @@
 
 Expo project gathering **all TP4 → TP8** demos in one place (navigation, auth, Redux, SQLite, Firebase).
 
+## TP Modules
+- **TP4** – Stack + tabs demo: Home/Settings + Details push, theme toggle via context.
+- **TP5** – Drawer behind login: simple AuthContext guards profile drawer.
+- **TP6** – Shared todos with Redux Toolkit across list + detail screens.
+- **TP7** – Remote fetch with SQLite offline cache fallback.
+- **TP8** – Firebase email/password auth with Firestore task sync (Google disabled).
+
 ## Run it
 ```bash
 npm install
