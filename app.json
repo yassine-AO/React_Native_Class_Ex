@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "React_Native_Class_Ex",
+    "slug": "React_Native_Class_Ex",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-sqlite",
+      "expo-web-browser"
+    ],
+    "extra": {
+      "firebaseApiKey": "AIzaSyBJecqFCmtUqdKw9UjJMoDMnXCdOjBHYuY",
+      "firebaseAuthDomain": "reactnativetps.firebaseapp.com",
+      "firebaseProjectId": "reactnativetps",
+      "firebaseStorageBucket": "reactnativetps.firebasestorage.app",
+      "firebaseMessagingSenderId": "790344830602",
+      "firebaseAppId": "1:790344830602:web:145e1dfd97c0779bbbe773",
+      "googleExpoClientId": "YOUR_GOOGLE_EXPO_CLIENT_ID",
+      "googleAndroidClientId": "YOUR_GOOGLE_ANDROID_CLIENT_ID",
+      "googleIosClientId": "YOUR_GOOGLE_IOS_CLIENT_ID",
+      "googleWebClientId": "YOUR_GOOGLE_WEB_CLIENT_ID"
+    }
+  }
+}
